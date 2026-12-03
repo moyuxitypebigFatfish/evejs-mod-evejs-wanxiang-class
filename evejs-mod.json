@@ -5,7 +5,7 @@
     "name": "神秘大肥鱼"
   },
   "category": "舰船",
-  "changelog": "",
+  "changelog": "修复了加成问题",
   "conflicts": [],
   "delisted": false,
   "description": "加强型魔像，来自大肥鱼研究所的最新力作！",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class/releases/download/v1.0.2/evejs-wanxiang-class-1.0.2.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class/releases/download/v1.0.11/evejs-wanxiang-class-1.0.11.zip"
     }
   ],
   "evejsVersions": [
@@ -32,8 +32,8 @@
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
   "requiresRestart": true,
-  "sha256": "002da12c8e70c1031b51a8843a1048c898e386aa7acc866ef0f87126b7497ff8",
-  "sizeBytes": 52624,
+  "sha256": "e01b229c8f1249a02ce167048606df4290ce888bd2fead7d3764de0cf1e1abb2",
+  "sizeBytes": 56683,
   "tags": [
     "舰船",
     "掠夺舰",
@@ -41,5 +41,5 @@
     "新船",
     "万象级"
   ],
-  "version": "1.0.2"
+  "version": "1.0.11"
 }
