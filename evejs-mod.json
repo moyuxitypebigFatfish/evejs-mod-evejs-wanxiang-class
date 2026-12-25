@@ -5,7 +5,7 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "修复了加成问题",
+  "changelog": "适配了1223版本",
   "conflicts": [],
   "delisted": false,
   "description": "加强型魔像，来自大肥鱼研究所的最新力作！",
@@ -14,26 +14,28 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class/releases/download/v1.0.21/evejs-wanxiang-class-1.0.21.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class/releases/download/v1.0.23/evejs-wanxiang-class-1.0.23.zip"
     }
   ],
   "evejsVersions": [
     "261125.3",
-    "261126.2"
+    "261126.2",
+    "261223.2",
+    "261223.x"
   ],
   "featured": false,
   "highlights": [],
   "history": [],
   "id": "evejs-wanxiang-class",
-  "publishedAt": "2026-12-23",
+  "publishedAt": "2026-12-25",
   "readme": [
     "在单机服里新增一艘加达里掠夺舰「万象级」（typeID 990007，克隆自魔像级 28710），与原版魔像级并存。护盾 15 万、装甲 12 万、结构 3 万、电容 3 万，四类电子战抗性 0.01（只承受 1%），导弹伤害/爆炸速度/导弹速度/目标标记/护盾回充/牵引按模板加强，无人机伤害与速度同步提升；四类 EWAR 抗性直接压制萨沙的感应压制与武器干扰。服务端启动时内存注入 itemTypes/shipTypes/typeDogma/shipDogmaAttributes；首次启动自动调用 tools/patch-client.js 给客户端打补丁（客户端需未运行），之后按 client-patched.json 跳过；客户端补丁写 types/typedogma/dogmaeffects/typelist/本地化/infobubbles/涂装，可 --restore 一键还原。\n> 兼容 EveJS 261125.3 / 261126.2，客户端 build 3724492。",
     "在 EveJS 单机服里新增一艘**加达里掠夺舰「万象级」**，typeID `990007`，克隆自魔像级 `28710`，与原版魔像级并存。"
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
   "requiresRestart": true,
-  "sha256": "0a5a9359af6074a208402f4d23029a6bcdc59a2b0b0090eb07b30727394fb57e",
-  "sizeBytes": 67808,
+  "sha256": "33e58b82dfaf8f1ae488b8c24cf4a13656764787e811cd393d81c6c2bfe03241",
+  "sizeBytes": 67867,
   "tags": [
     "舰船",
     "掠夺舰",
@@ -41,5 +43,5 @@
     "新船",
     "万象级"
   ],
-  "version": "1.0.21"
+  "version": "1.0.23"
 }
